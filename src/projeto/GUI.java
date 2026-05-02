@@ -15,7 +15,7 @@ public class GUI extends JFrame implements ActionListener {
         setTitle("Caixa eletronico");
         setSize(400, 550);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        // Layout vertical para ficar igual ao PDF da UNICID
+        
         setLayout(new GridLayout(0, 1, 10, 10)); 
         setLocationRelativeTo(null);
 
@@ -51,7 +51,7 @@ public class GUI extends JFrame implements ActionListener {
         setVisible(true);
     }
 
-    @Override
+    
     public void actionPerformed(ActionEvent e) {
         if (e.getSource() == btnSaque) {
             String val = JOptionPane.showInputDialog(this, "Valor do Saque:");

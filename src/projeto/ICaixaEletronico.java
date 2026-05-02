@@ -1,8 +1,7 @@
 package projeto;
 
-/**
- * Interface que define as operações obrigatórias do Caixa Eletrônico.
- */
+	//Interface que define as operações obrigatórias do Caixa Eletrônico.
+
 public interface ICaixaEletronico {
     public String pegaValorTotalDisponivel();
     public String sacar(Integer valor);
